@@ -43,7 +43,7 @@ We formally **disprove** `OMA.S_mo_124897.main` (`OMA.disproof : ¬ (type_of% @O
 python3 scripts/01_verify_artifact.py lean/mo-124897.lean lean/OMAStatements/S_mo_124897.lean reports/verification_report.json
 
 
-# 3. Recompile paper/main.pdf from LaTeX source (requires tectonic)
+# 2. Recompile paper/main.pdf from LaTeX source (requires tectonic)
 python3 scripts/04_build_paper.py paper/main.tex
 ```
 
